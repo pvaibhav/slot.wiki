@@ -4,7 +4,7 @@ Each game on the shelf is a cartridge with a label. With `Artwork.pack` on the c
 
 ## How to use it
 
-Put `Artwork.pack` from the [release page](https://github.com/pvaibhav/slot/releases) in the card's `Labels/` folder. Slot labels every game the pack knows the next time it starts.
+`Artwork.pack` holds 5,472 ready-made labels in one 125 MB download: 1,555 for Game Boy, 1,274 for Game Boy Color and 2,643 for GBA. Put it from the [release page](https://github.com/pvaibhav/slot/releases) in the card's `Labels/` folder. Slot labels every game the pack knows the next time it starts.
 
 For games the pack doesn't know, use upstream's **Fetch Missing Art** in the **Network** menu.
 
