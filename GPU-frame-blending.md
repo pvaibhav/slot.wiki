@@ -2,6 +2,8 @@ Frame Blending (Settings > Screen) smooths the flicker that many Game Boy and GB
 
 ## What changed
 
+This change comes in the next release after v1.15.2-pvaibhav.2.
+
 Slot used to ask the emulator core to blend frames. Each core did it differently, and gpSP had no Ghosting at all. Since November 2026 the emulator never blends. Slot blends on the GPU instead, for every shader and every core:
 
 - **Off** shows each frame as the core draws it.

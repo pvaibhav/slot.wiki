@@ -1,12 +1,25 @@
-This wiki explains how this fork of slot's features work and what they cost, in more detail than the README. Each page says what you get, then shows the measurements behind it.
+This wiki explains what this fork of slot adds to [upstream slot](https://github.com/BrandonKowalski/slot), in more detail than the README. Each page says what you get and how to turn it on, then how it works and what we measured.
 
 All measurements come from an Anbernic RG SP (Allwinner H700, Mali-G31 GPU, four Cortex-A53 cores) running BaseOS.
 
-## Pages
+## Screen
 
-- [GPU frame blending](GPU-frame-blending): why Mix and Ghosting moved from the emulator to the GPU, and what it costs.
-- [120 Hz and run-ahead](120-Hz-and-run-ahead): how much input lag each one removes, what it costs in CPU, and which panels support 120 Hz.
-- [Fast-forward](Fast-forward): how fast fast-forward runs, and why heavy scenes run slower.
-- [Colour correction compared](Colour-correction-compared): how slot's core colour correction compares with the presets in another slot fork.
+- [Authentic shader](Authentic-shader): each console's own screen, as it looks in room light.
+- [Panel colour calibration](Panel-colour-calibration): measured colour correction for the RG SP and RG34XX SP screens.
+- [GPU frame blending](GPU-frame-blending): Mix and Ghosting on the GPU, for every shader and core.
+- [120 Hz and run-ahead](120-Hz-and-run-ahead): lower input lag on supported panels, and how it compares with run-ahead.
 
-The code lives at [pvaibhav/slot](https://github.com/pvaibhav/slot). Upstream slot is [BrandonKowalski/slot](https://github.com/BrandonKowalski/slot).
+## Battery
+
+- [CPU speed and battery](CPU-speed-and-battery): when slot lets the CPU slow down, and how much it saves.
+
+## Games
+
+- [RetroAchievements](RetroAchievements): earn achievements online or offline, with Wi-Fi kept on during play.
+- [Cheats](Cheats): turn cheats on and off from the in-game menu.
+- [Cart labels](Cart-labels): label your carts offline with `Artwork.pack`.
+
+## Background
+
+- [Updates and releases](Updates-and-releases): how the fork follows upstream, and how to update.
+- [Colour correction compared](Colour-correction-compared): slot's core colour correction against another fork's presets.

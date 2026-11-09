@@ -1,4 +1,4 @@
-On a supported panel, slot runs the screen at 120 Hz. Games still run at their own speed of about 59.73 frames a second, but a new frame reaches the screen sooner. Run-Ahead is a separate setting under Gameplay, off by default, for GBA games on mGBA.
+On a supported panel, slot runs the screen at 120 Hz. Games still run at their own speed of about 59.73 frames a second, but a new frame reaches the screen sooner. Run-Ahead is upstream slot's setting under Gameplay, off by default, for GBA games on mGBA. We measured it here to compare the two.
 
 ## Input lag
 
