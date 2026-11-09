@@ -17,4 +17,4 @@ The RG34XX SP has its own table. Slot reads the exact model from BaseOS and pick
 
 Nothing. The H700's display hardware applies the table as it sends each frame to the screen, after slot has drawn it. It covers games and menus alike, and adds no work for the CPU or GPU.
 
-NextUI uses the same tables.
+Official NextUI uses the same display hardware, but with a simpler table built from red, green and blue gains, so it doesn't correct the gamma curve. The measured tables are also in [my NextUI fork](https://github.com/pvaibhav/NextUI).
