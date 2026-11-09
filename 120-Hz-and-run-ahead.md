@@ -1,8 +1,8 @@
-On a supported panel, slot runs the screen at 120 Hz. Games still run at their own speed of about 59.73 frames a second, but a new frame reaches the screen sooner. Run-Ahead is upstream slot's setting under Gameplay, off by default, for GBA games on mGBA. We measured it here to compare the two.
+On a supported panel, slot runs the screen at 120 Hz. Games still run at their own speed of about 59.73 frames a second, but a new frame reaches the screen sooner. Run-Ahead is upstream slot's setting under Gameplay, off by default, for GBA games on mGBA. I measured it here to compare the two.
 
 ## Input lag
 
-A test ROM reads the A button once per frame and shows the result one frame later, so run-ahead has a frame of delay it can remove. We pressed A in software 120 times per mode and timed how long the first changed picture took to reach the screen:
+A test ROM reads the A button once per frame and shows the result one frame later, so run-ahead has a frame of delay it can remove. I pressed A in software 120 times per mode and timed how long the first changed picture took to reach the screen:
 
 | Mode | Median | 95th percentile |
 | --- | ---: | ---: |
@@ -42,9 +42,9 @@ Slot uses 120 Hz only on these exact model and panel pairs, at 720 by 480:
 
 | BaseOS model | Panel driver | Evidence |
 | --- | --- | --- |
-| RG SP (`rgsp`) | `rg34xxsp_v1` | The full test above, on our own device |
+| RG SP (`rgsp`) | `rg34xxsp_v1` | The full test above, on my own device |
 | RG34XX SP (`rg34xxsp`) | `rg34xxsp_v1` | A live 120.14 Hz measurement; ROCKNIX also has a 120 Hz mode for it |
-| RG34XX (`rg34xx`) | `fog_fj035fhd05_v1` | ROCKNIX has a 120 Hz mode for it; we have no device to test |
+| RG34XX (`rg34xx`) | `fog_fj035fhd05_v1` | ROCKNIX has a 120 Hz mode for it; I have no device to test |
 
 Other models that share a panel driver name can have a 640 by 480 panel, so slot checks the model, the panel and its timings together. Every other panel keeps its own refresh rate. Slot sets 120 Hz at start and again on wake, never during a game, and checks the result before using it.
 

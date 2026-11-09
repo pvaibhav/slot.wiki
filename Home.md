@@ -1,4 +1,4 @@
-This wiki explains what this fork of slot adds to [upstream slot](https://github.com/BrandonKowalski/slot), in more detail than the README. Each page says what you get and how to turn it on, then how it works and what we measured.
+This wiki explains what this fork of slot adds to [upstream slot](https://github.com/BrandonKowalski/slot), in more detail than the README. Each page says what you get and how to turn it on, then how it works and what I measured.
 
 All measurements come from an Anbernic RG SP (Allwinner H700, Mali-G31 GPU, four Cortex-A53 cores) running BaseOS.
 

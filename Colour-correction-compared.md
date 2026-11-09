@@ -1,4 +1,4 @@
-In October 2026 we compared slot's colour correction with the colour presets in the [RetroGame66 fork of slot](https://github.com/RetroGame66/slot/tree/5b146a33339cc615358f8a5824557fc7e0d6d5fb) (branch `66-mods`, commit `5b146a3`).
+In October 2026 I compared slot's colour correction with the colour presets in the [RetroGame66 fork of slot](https://github.com/RetroGame66/slot/tree/5b146a33339cc615358f8a5824557fc7e0d6d5fb) (branch `66-mods`, commit `5b146a3`).
 
 ## What each one does
 
@@ -10,7 +10,7 @@ Slot's Colour Correction setting asks the emulator core to correct colours. For 
 0.195  0.075  0.730
 ```
 
-This is the same arithmetic as RetroArch's `gba-color` shader. We checked every one of the 32,768 GBA colours, and gpSP's table matches mGBA's formula exactly. It also darkens midtones: a middle grey of 128 comes out near 90.
+This is the same arithmetic as RetroArch's `gba-color` shader. I checked every one of the 32,768 GBA colours, and gpSP's table matches mGBA's formula exactly. It also darkens midtones: a middle grey of 128 comes out near 90.
 
 The RetroGame66 fork adds a shader after the emulator with 18 colour grades for GBA and GBC. Five are colour matrices, named AGB-001, libretro GBA, VBA, GBC transpose and NDS. The rest are grayscale, duotones, palette mappings and photographic looks. You can also pick one of seven LCD masks.
 
@@ -26,7 +26,7 @@ None of the fork's grades matches slot's correction. The closest is libretro GBA
 
 ![The AGB-001 grade with each of the seven LCD masks](images/deorem-agb001-masks.png)
 
-The sheets apply each colour transform to a published screenshot of Metroid: Zero Mission. We checked every pixel of our renders against the fork's own shader running in WebGL 2, and none differed. They leave out the RG SP's panel calibration, so they don't predict how a real GBA looks under any particular light.
+The sheets apply each colour transform to a published screenshot of Metroid: Zero Mission. I checked every pixel of my renders against the fork's own shader running in WebGL 2, and none differed. They leave out the RG SP's panel calibration, so they don't predict how a real GBA looks under any particular light.
 
 Since then this fork added the Authentic shader, which models each console's reflective screen from measurements. See the [README](https://github.com/pvaibhav/slot#readme).
 

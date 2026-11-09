@@ -18,7 +18,7 @@ A test ROM turns one pixel from black to white and back on every frame. This is 
 
 <p align="center"><img src="images/frame-blending-flicker.svg" width="80%" alt="Eight frames of a pixel that alternates white and black. Off shows it alternating. Mix shows a steady middle grey. Ghosting on GBA shows light grey and near-black, a softer flicker."></p>
 
-We read the pixel 24 times per mode, on a scale of 0 to 243:
+I read the pixel 24 times per mode, on a scale of 0 to 243:
 
 | Mode | mGBA, old | gpSP, old | New, both cores |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ The new Mix sits exactly halfway between black and white. The cores' own mixing 
 
 ## What it costs
 
-We ran six scenes on the RG SP at 120 Hz with the Grid shader. Each figure is the median of two 10-second runs. CPU is the whole slot process, where 100% is one of the four cores. GPU is how busy the Mali GPU was at its lowest clock of 420 MHz. Core time is the emulator's work per frame, out of a 16.7 ms frame.
+I ran six scenes on the RG SP at 120 Hz with the Grid shader. Each figure is the median of two 10-second runs. CPU is the whole slot process, where 100% is one of the four cores. GPU is how busy the Mali GPU was at its lowest clock of 420 MHz. Core time is the emulator's work per frame, out of a 16.7 ms frame.
 
 | Scene | Mode | CPU % old | CPU % new | GPU % old | GPU % new | Core ms old | Core ms new |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |

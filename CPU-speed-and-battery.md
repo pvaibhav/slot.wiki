@@ -17,7 +17,7 @@ When a GBA game on mGBA pauses or ends, slot goes back to `schedutil`.
 
 ## Why GBA on mGBA runs at full speed
 
-In our tests, GBA games on mGBA still missed frames under `schedutil`, and stopped missing them at full speed.
+In my tests, GBA games on mGBA still missed frames under `schedutil`, and stopped missing them at full speed.
 
 ## How much it saves
 
