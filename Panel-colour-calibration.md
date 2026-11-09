@@ -30,6 +30,22 @@ This is a simulation of the shelf with and without the table, worked out from th
 </p>
 <p align="center">Without the table (left) and with it (right). Simulated, not photographed.</p>
 
+The same simulation on three games, with the [Authentic shader](Authentic-shader):
+
+<p align="center">
+<img src="images/rgsp-authentic-gba-uncorrected.png" width="48%" alt="Advance Wars on GBA as the uncorrected panel shows it, with a cooler, blue-green cast">
+<img src="images/rgsp-authentic-gba-corrected.png" width="48%" alt="Advance Wars on GBA with the correction, in neutral colours">
+</p>
+<p align="center">
+<img src="images/rgsp-authentic-gbc-uncorrected.png" width="48%" alt="Super Mario Bros. Deluxe on GBC as the uncorrected panel shows it, with a cooler, blue-green cast">
+<img src="images/rgsp-authentic-gbc-corrected.png" width="48%" alt="Super Mario Bros. Deluxe on GBC with the correction, in neutral colours">
+</p>
+<p align="center">
+<img src="images/rgsp-authentic-gb-uncorrected.png" width="48%" alt="Metroid II on Game Boy as the uncorrected panel shows it, with a cooler, blue-green cast">
+<img src="images/rgsp-authentic-gb-corrected.png" width="48%" alt="Metroid II on Game Boy with the correction, in neutral colours">
+</p>
+<p align="center">Without the table (left) and with it (right). Simulated, not photographed.</p>
+
 The simulation reverses the table one channel at a time and assumes a standard screen. Both halves use the same brightness scale, so the panel's own white fits. That's why the corrected side looks a little dimmer: reaching D65 means giving up some of the panel's green and blue.
 
 The RG34XX SP has its own table. Slot reads the exact model from BaseOS and picks the right table, so a table never lands on a screen it wasn't made for.
