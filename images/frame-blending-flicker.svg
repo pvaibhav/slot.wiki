@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="352" viewBox="0 0 740 352" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="740" height="352" rx="10" fill="#f6f7f9"/>
+<text x="170" y="32" font-size="14" fill="#555">Frame 1 to 8, about 16.7 ms each</text>
+<text x="156" y="85.0" font-size="15" text-anchor="end" fill="#222" font-weight="400">The game draws</text>
+<rect x="170" y="58" width="44" height="44" rx="4" fill="rgb(255,255,255)" stroke="#999"/>
+<rect x="220" y="58" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<rect x="270" y="58" width="44" height="44" rx="4" fill="rgb(255,255,255)" stroke="#999"/>
+<rect x="320" y="58" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<rect x="370" y="58" width="44" height="44" rx="4" fill="rgb(255,255,255)" stroke="#999"/>
+<rect x="420" y="58" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<rect x="470" y="58" width="44" height="44" rx="4" fill="rgb(255,255,255)" stroke="#999"/>
+<rect x="520" y="58" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<text x="578" y="85.0" font-size="14" fill="#555">white, black, white, black</text>
+<line x1="20" x2="720" y1="113" y2="113" stroke="#ccc"/>
+<text x="156" y="151.0" font-size="15" text-anchor="end" fill="#222" font-weight="600">Off</text>
+<rect x="170" y="124" width="44" height="44" rx="4" fill="rgb(243,243,243)" stroke="#999"/>
+<rect x="220" y="124" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<rect x="270" y="124" width="44" height="44" rx="4" fill="rgb(243,243,243)" stroke="#999"/>
+<rect x="320" y="124" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<rect x="370" y="124" width="44" height="44" rx="4" fill="rgb(243,243,243)" stroke="#999"/>
+<rect x="420" y="124" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<rect x="470" y="124" width="44" height="44" rx="4" fill="rgb(243,243,243)" stroke="#999"/>
+<rect x="520" y="124" width="44" height="44" rx="4" fill="rgb(0,0,0)" stroke="#999"/>
+<text x="578" y="151.0" font-size="14" fill="#555">flickers</text>
+<text x="156" y="217.0" font-size="15" text-anchor="end" fill="#222" font-weight="600">Mix</text>
+<rect x="170" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<rect x="220" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<rect x="270" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<rect x="320" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<rect x="370" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<rect x="420" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<rect x="470" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<rect x="520" y="190" width="44" height="44" rx="4" fill="rgb(122,122,122)" stroke="#999"/>
+<text x="578" y="217.0" font-size="14" fill="#555">steady grey</text>
+<text x="156" y="283.0" font-size="15" text-anchor="end" fill="#222" font-weight="600">Ghosting (GBA)</text>
+<rect x="170" y="256" width="44" height="44" rx="4" fill="rgb(150,150,150)" stroke="#999"/>
+<rect x="220" y="256" width="44" height="44" rx="4" fill="rgb(28,28,28)" stroke="#999"/>
+<rect x="270" y="256" width="44" height="44" rx="4" fill="rgb(150,150,150)" stroke="#999"/>
+<rect x="320" y="256" width="44" height="44" rx="4" fill="rgb(28,28,28)" stroke="#999"/>
+<rect x="370" y="256" width="44" height="44" rx="4" fill="rgb(150,150,150)" stroke="#999"/>
+<rect x="420" y="256" width="44" height="44" rx="4" fill="rgb(28,28,28)" stroke="#999"/>
+<rect x="470" y="256" width="44" height="44" rx="4" fill="rgb(150,150,150)" stroke="#999"/>
+<rect x="520" y="256" width="44" height="44" rx="4" fill="rgb(28,28,28)" stroke="#999"/>
+<text x="578" y="283.0" font-size="14" fill="#555">softer flicker</text>
+</svg>

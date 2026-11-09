@@ -14,7 +14,11 @@ Authentic always ghosts, whatever the setting says. The blend runs on the game's
 
 ## How it looks
 
-A test ROM turns one pixel from black to white and back on every frame. We read that pixel from the RG SP's screen 24 times:
+A test ROM turns one pixel from black to white and back on every frame. This is what the RG SP's screen showed for that pixel in each mode:
+
+<p align="center"><img src="images/frame-blending-flicker.svg" width="80%" alt="Eight frames of a pixel that alternates white and black. Off shows it alternating. Mix shows a steady middle grey. Ghosting on GBA shows light grey and near-black, a softer flicker."></p>
+
+We read the pixel 24 times per mode, on a scale of 0 to 243:
 
 | Mode | mGBA, old | gpSP, old | New, both cores |
 | --- | --- | --- | --- |

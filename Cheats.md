@@ -6,6 +6,8 @@ Turn cheats on and off from a game's in-game menu. Each release includes a pack 
 2. Start a game on the mGBA core, and open the in-game menu.
 3. Open **Cheats**, between Screenshots and Settings. Each cheat has an On/Off switch. Press A, Left or Right to flip it.
 
+<p align="center"><img src="images/cheats.png" width="70%" alt="The Cheats page for Super Mario Bros. Deluxe, listing cheats such as Always Have Fire with On and Off switches, over the dimmed game"></p>
+
 The change reaches the game at once. Slot remembers which cheats are on for each game, and turns them back on the next time you play it.
 
 The Cheats row shows only for games that have cheats.

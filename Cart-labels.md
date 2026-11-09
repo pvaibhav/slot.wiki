@@ -1,5 +1,7 @@
 Each game on the shelf is a cartridge with a label. With `Artwork.pack` on the card, slot labels your carts from it without a network connection.
 
+<p align="center"><img src="images/carousel.gif" width="70%" alt="Scrolling the cart shelf across Game Boy Advance, Game Boy and Game Boy Color carts, each with its label"></p>
+
 ## How to use it
 
 Put `Artwork.pack` from the [release page](https://github.com/pvaibhav/slot/releases) in the card's `Labels/` folder. Slot labels every game the pack knows the next time it starts.
